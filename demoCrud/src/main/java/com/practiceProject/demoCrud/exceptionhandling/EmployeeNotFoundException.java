@@ -1,0 +1,7 @@
+package com.practiceProject.demoCrud.exceptionhandling;
+
+public class EmployeeNotFoundException extends RuntimeException {
+    public EmployeeNotFoundException(String message) {
+        super(message);
+    }
+}
